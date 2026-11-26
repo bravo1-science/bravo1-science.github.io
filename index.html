@@ -14,15 +14,173 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"BRAVO1 Scientific Research","description":"Independent scientific research in biology and physiology."}</script>
 <style>
 :root{color-scheme:dark;--bg:#0b1114;--panel:#111c20;--line:#2b3b3c;--text:#edf2ed;--muted:#a6b6b0;--accent:#c1dfc9;--gold:#d1bd8c}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit}a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}.wrap{width:min(1180px,calc(100% - 48px));margin:auto}.top{border-bottom:1px solid var(--line)}.nav{min-height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{text-decoration:none;font-weight:800;letter-spacing:.16em;font-size:19px;white-space:nowrap}.brand span{color:var(--accent)}.navlinks{display:flex;gap:30px;flex-wrap:wrap}.navlinks a{text-decoration:none;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--text)}.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line);background:radial-gradient(ellipse at 80% 25%,#203833 0,transparent 45%)}.hero-inner{min-height:590px;display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px;padding-top:90px;padding-bottom:100px}.eyebrow,.label,.index,.footer{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;text-transform:uppercase;letter-spacing:.13em}.eyebrow{font-size:11px;color:var(--accent);margin:0 0 24px}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(50px,7.5vw,94px);letter-spacing:-.045em;line-height:1.02;margin:0;max-width:750px}.hero h1 em{font-weight:400;color:var(--accent)}.lead{font-size:18px;color:var(--muted);max-width:560px;margin:28px 0 34px}.button{display:inline-flex;align-items:center;gap:30px;padding:14px 18px;border:1px solid #7ea395;color:var(--text);text-decoration:none;font-size:13px}.button:hover{background:#1d322d}.graphic{height:300px;position:relative;display:grid;place-items:center}.orbit{width:min(100%,300px);aspect-ratio:1;border:1px solid #537267;border-radius:50%;position:relative;display:grid;place-items:center}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #344c45;border-radius:50%;inset:17%}.orbit:after{inset:34%;background:#162923}.cross{position:absolute;width:120%;height:1px;background:#344c45;transform:rotate(-35deg)}.cross:after{content:"";position:absolute;width:100%;height:1px;background:#344c45;transform:rotate(70deg)}.orbit-label{position:relative;z-index:1;color:var(--accent);font:11px ui-monospace,monospace;letter-spacing:.12em}.section{padding:100px 0;border-bottom:1px solid var(--line)}.section-head{display:grid;grid-template-columns:1fr 2fr;gap:30px;margin-bottom:48px}.label{font-size:11px;color:var(--accent);margin:9px 0}.section h2{font-family:Georgia,serif;font-weight:400;font-size:clamp(36px,5vw,56px);line-height:1.1;letter-spacing:-.03em;margin:0}.section-intro{color:var(--muted);max-width:610px;margin:17px 0 0}.publication{border:1px solid var(--line);background:var(--panel);padding:34px;display:grid;grid-template-columns:1fr 2fr;gap:30px}.index{font-size:10px;color:var(--gold)}.publication h3{font-family:Georgia,serif;font-size:27px;font-weight:400;margin:0 0 12px}.publication p{color:var(--muted);margin:0;max-width:590px}.areas{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.area{padding:30px 26px 30px 0;border-bottom:1px solid var(--line)}.area+.area{padding-left:26px;border-left:1px solid var(--line)}.area .index{color:var(--accent)}.area h3{font-size:18px;margin:38px 0 12px;font-weight:500}.area p,.about p{font-size:15px;color:var(--muted);margin:0;max-width:560px}.about{display:grid;grid-template-columns:1fr 2fr;gap:30px}.about h2{margin-bottom:25px}.about p+p{margin-top:18px}.footer{padding:30px 0;color:#839690;font-size:10px;display:flex;justify-content:space-between;gap:20px}.footer a{color:var(--accent);text-decoration:none}@media(max-width:700px){.wrap{width:calc(100% - 36px)}.nav{align-items:flex-start;flex-direction:column;padding:20px 0;gap:14px}.navlinks{gap:18px}.hero-inner{min-height:auto;grid-template-columns:1fr;padding:75px 0 65px;gap:35px}.graphic{height:180px}.orbit{width:180px}.section{padding:70px 0}.section-head,.publication,.about{grid-template-columns:1fr;gap:18px}.areas{grid-template-columns:1fr}.area,.area+.area{padding:25px 0;border-left:0}.area h3{margin-top:20px}.footer{flex-direction:column}}
+.graphic{place-items:end end}.orbit{width:min(100%,240px);margin-right:18px;margin-bottom:8px}@media(max-width:700px){.orbit{width:144px;margin-right:24px;margin-bottom:0}}
+/* BRAVO1 SITE UPDATE v1.2 */
+@media(max-width:700px){.orbit{transform:translateY(-30px)}}
+.library-tools{margin:0 0 30px;display:grid;gap:10px;max-width:610px}
+.library-tools label{font:11px ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.library-tools input{font:inherit;font-size:16px;color:var(--text);background:var(--bg);border:1px solid #7ea395;border-radius:0;padding:13px 15px;width:100%;appearance:none}
+.library-tools input:focus{outline:2px solid var(--accent);outline-offset:3px}
+.library-tools .search-note{font-size:12px;color:var(--muted);margin:0}
+#publication-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;align-items:start}
+#publication-list article{min-width:0;max-width:none!important}
+#publication-list article[hidden]{display:none!important}
+#publication-list article img{display:block;width:100%;aspect-ratio:210/297;object-fit:contain;object-position:top;background:var(--panel);border:1px solid var(--line)}
+#publication-list article h3{font-family:Georgia,serif;font-weight:400;font-size:21px;line-height:1.2;margin:15px 0 8px;overflow-wrap:anywhere}
+#publication-list article p{font-size:13px;color:var(--muted);margin:7px 0}
+#publication-list article a{color:var(--accent);text-underline-offset:3px}
+#library-empty{color:var(--muted);margin:20px 0 0}
+.strategic-principle{margin:38px 0 0;color:var(--accent);font-family:Georgia,serif;font-size:21px;font-style:italic}
+#research .area:nth-child(3n+1){padding-left:0;border-left:0}
+.communications video{display:block;width:100%;height:auto;max-width:720px;background:var(--panel);border:1px solid var(--line)}
+.communications .media-caption{margin:15px 0 0;color:var(--muted);font-size:12px}
+@media(max-width:1024px){#publication-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){#publication-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}#publication-list article h3{font-size:18px}#research .area:nth-child(3n+1){padding:25px 0}.library-tools{margin-bottom:24px}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="#top" aria-label="BRAVO1 home">BRAVO<span>1</span> <span style="font-weight:400;font-size:10px;letter-spacing:.12em;color:#a6b6b0">/ SCIENTIFIC RESEARCH</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#publications">Publications</a><a href="#research">Research areas</a><a href="#about">About</a></nav></div></header>
+<header class="top"><div class="wrap nav"><a class="brand" href="#top" aria-label="BRAVO1 home">BRAVO<span>1</span> <span style="font-weight:400;font-size:10px;letter-spacing:.12em;color:#a6b6b0">/ SCIENTIFIC RESEARCH</span></a><nav class="navlinks" aria-label="Main navigation"><a href="#publications">Publications</a><a href="#research">Strategic Research</a><a href="#about">About</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap hero-inner"><div><p class="eyebrow">Independent inquiry / Open knowledge</p><h1>Research with<br><em>lasting purpose.</em></h1><p class="lead">BRAVO1 is an independent scientific research initiative exploring biology, physiology and related fields.</p><a class="button" href="#publications">Explore publications <span aria-hidden="true">↗</span></a></div><div class="graphic" aria-hidden="true"><div class="orbit"><span class="cross"></span><span class="orbit-label">BRAVO1 / 01</span></div></div></div></section>
-<section class="section" id="publications"><div class="wrap"><div class="section-head"><p class="label">01 / Publications</p><div><h2>Scientific publications</h2><p class="section-intro">A place for research outputs and their permanent records.</p></div></div><div id="publication-list"><article style="max-width:280px"><a href="pdfs/24497621.pdf"><img src=covers/24497621.jpg alt="THE &quot;NORMAL&quot; TESTOSTERONE PARADOX - Biological Footprint, Six-Gate State Aliasing, Differential Endocrine Memory, and the Forced-State Epigenome Under Exogenous Testosterone" style="width:100%;height:auto;display:block"></a><h3>THE &quot;NORMAL&quot; TESTOSTERONE PARADOX - Biological Footprint, Six-Gate State Aliasing, Differential Endocrine Memory, and the Forced-State Epigenome Under Exogenous Testosterone</h3><p>Richard Villela | 2026</p><p><a href="pdfs/24497621.pdf">Read PDF</a> | <a href="https://doi.org/10.5281/zenodo.24497621">DOI</a></p></article></div></div></section>
-<section class="section" id="research"><div class="wrap"><div class="section-head"><p class="label">02 / Research areas</p><div><h2>Foundations for inquiry</h2><p class="section-intro">Research across interconnected fields of biology, physiology and pharmacology.</p></div></div><div class="areas"><article class="area"><span class="index">01 / Research</span><h3>Evolutionary Biology</h3></article><article class="area"><span class="index">02 / Research</span><h3>Epigenetic Regulation</h3></article><article class="area"><span class="index">03 / Research</span><h3>Endocrine Physiology</h3></article><article class="area"><span class="index">04 / Research</span><h3>Anabolic Physiology</h3></article><article class="area"><span class="index">05 / Research</span><h3>Comparative Physiology</h3></article><article class="area"><span class="index">06 / Research</span><h3>Molecular Pharmacology</h3></article><article class="area"><span class="index">07 / Research</span><h3>Muscle Biology</h3></article><article class="area"><span class="index">08 / Research</span><h3>Longevity and Regeneration</h3></article></div></div></section>
-<section class="section" id="about"><div class="wrap about"><p class="label">03 / About BRAVO1</p><div><h2>Independent scientific research.</h2><p>BRAVO1 Scientific Research is an independent scientific research initiative. Its research framework is Evolutionary Anabolic Epigenetics (EAE).</p><p>Research author: Richard Villela<br>ORCID: <a href="https://orcid.org/0009-0003-7542-4190">0009-0003-7542-4190</a></p></div></div></section>
+<section class="section" id="publications"><div class="wrap"><div class="section-head"><p class="label">01 / Publications</p><div><h2>Scientific publications</h2><p class="section-intro">A place for research outputs and their permanent records.</p></div></div><div class="library-tools"><label for="library-search">Search the scientific library</label><input type="search" id="library-search" placeholder="Search by word, phrase or subject" autocomplete="off" aria-describedby="library-search-note"><p id="library-search-note" class="search-note">Search titles, abstracts, keywords and publication details. Full-text indexing is forthcoming.</p><p id="library-count" class="search-note" role="status" aria-live="polite">1 publication · Newest first</p></div><div id="publication-list"><article data-search="THE &quot;NORMAL&quot; TESTOSTERONE PARADOX - Biological Footprint, Six-Gate State Aliasing, Differential Endocrine Memory, and the Forced-State Epigenome Under Exogenous Testosterone OPENING — THE SCIENTIFIC QUESTION
+Bioidentical: Identical to What?
+The remarkable achievement of reproducing a human hormone raises a larger question about what it means to reproduce human biology.
+Modern science has accomplished something extraordinary. It can manufacture testosterone with the same defining chemical structure as the hormone produced naturally by the human organism. This is a genuine achievement. This monograph begins by granting it in full.
+Following cleavage of an administered testosterone ester, the released testosterone molecule can possess the same canonical chemical structure and stereochemistry as testosterone synthesized by a Leydig cell. It can bind the same androgen receptor as testosterone and act as the same ligand at that molecular level.
+The structural claim therefore stands.
+The larger biological claim remains to be established.
+Textual map — One ligand, two causal histories
+Endogenous route
+Organismal conditions
+→ Neuroendocrine instruction
+→ Leydig-cell steroidogenesis
+→ Testosterone output
+↺ Feedback to the regulatory system
+Administered route
+Industrial synthesis
+→ Formulation
+→ Administration
+→ Ester cleavage
+→ Testosterone ligand
+After arrival, that ligand enters two connected but distinct biological processes:
+Testosterone ligand
+├→ Distribution, binding, tissue entry, conversion, and clearance
+└→ Feedback modification of endogenous instruction and output
+Point of molecular convergence
+The canonical testosterone structure
+What that convergence does not, by itself, establish
+Same provenance
+Same production history
+Same regulatory history
+Same temporal architecture
+Same compartmental exposure
+Same functional reserve
+Same organismal state
+Same complete biological consequences
+The map marks the boundary of the chemical claim. It does not assign the biological consequences a direction in advance. It establishes that those consequences cannot be deduced from structural bioidentity alone.
+Structure establishes structure. It does not establish the molecule’s production history, the endocrine conditions under which it appeared, the temporal pattern through which it was delivered, or the system-level state produced when it entered the organism.
+There are at least three distinct scientific comparisons.
+Textual map — The three levels of identity
+Level 1 — The molecule
+Does the active molecular species possess the same canonical chemical structure and stereochemistry?
+Level 2 — The molecular population
+Does the population of molecules possess the same source, production history, isotopic distribution, exposure pattern, and processing history?
+Level 3 — The organism
+Does the receiving organism occupy the same regulatory, metabolic, temporal, compartmental, functional, and historical state—and exhibit the same biological response?
+The governing relation is:
+Level 1
+⇏ Level 2
+Level 1
+⇏ Level 3
+Here, ⇏ means does not, by itself, establish.
+A correct answer at the molecular level cannot substitute for missing evidence at the population or organismal levels.
+This is where biological identity becomes owner-dependent.
+The molecule may be structurally identical, but its complete biological identity in operation is not a property of the ligand alone. Beyond structure, it varies with the organism that produces or receives it; the regulatory architecture governing its appearance; the enzymes, binding proteins, tissues, and compartments through which it moves; the conversions it undergoes; the timing and duration of exposure; and the biological history of the system in which it acts.
+Even identical testosterone molecules occupying androgen receptors need not be intrinsically distinguishable by those receptors. This monograph does not propose an invisible molecular label that makes host-produced testosterone inherently beneficial or externally produced testosterone inherently different in receptor activity.
+The distinction lies elsewhere.
+It lies in measurable population chemistry, provenance, host handling, temporal exposure, tissue distribution, feedback, functional reserve, and organismal state.
+This is not a semantic objection to the word bioidentical. It is a demand that different identity predicates remain distinct.
+Textual guardrail — The identity boundaries
+Molecular identity
+⇏ Biosynthetic identity
+Biosynthetic identity
+⇏ Assimilative identity
+Concentration identity
+⇏ Temporal identity
+Circulating exposure
+⇏ Tissue exposure
+Ligand replacement
+⇏ Regulatory restoration
+Numerical equivalence
+⇏ Physiological equivalence
+The more extensive the biological equivalence being claimed, the more extensive the evidence required to establish it.
+The chemical formula remains indispensable for identifying the ligand. It cannot be substituted for the missing biological evidence concerning the molecular population, the receiving organism, or the state created by the intervention.
+Note on Rurik
+Rurik is the name given to the illustrative human figure introduced in Movement I.
+He is not presented as a reconstructed historical individual, nor as the medieval ruler who shared the name. He represents the ancestral human organism before testosterone could be supplied as a manufactured input: a living system in which hormonal output emerged from the interaction of energy availability, threat, recovery, reproductive demand, neuroendocrine instruction, and steroidogenic execution.
+Rurik gives human form to the regulated organism examined throughout this monograph. His role is not to idealize ancestral physiology. His role is to make the original causal order visible.
+Textual map — Rurik’s causal order
+Energy availability
++ Threat
++ Recovery
++ Reproductive demand
++ Environmental conditions
+↓
+Organismal integration
+↓
+Neuroendocrine instruction
+↓
+Steroidogenic execution
+↓
+Endogenous testosterone output
+↺
+Feedback, adaptation, and continued regulation
+The organism encountered its conditions, processed them, generated endocrine instruction, executed steroidogenesis, and produced the hormone.
+Testosterone was an output of the living system before it became an input that could be manufactured and administered independently of that system.
+The modern intervention therefore introduces a causal reversal.
+Original causal order
+Conditions
+→ Organismal integration
+→ Endocrine instruction
+→ Testosterone output
+External-input order
+Manufactured testosterone
+→ Organismal exposure
+→ Feedback response
+→ Modified endogenous instruction and output
+Rurik does not prove the monograph’s thesis. He preserves the causal order that the evidence must examine.
+The S.A.M.E. test
+The central distinction can be carried through four questions.
+S — Structure
+Is the active testosterone molecule structurally the same?
+A — Architecture
+Was it generated through the same production route, regulatory architecture, and causal sequence?
+M — Metabolism
+Is it distributed, bound, converted, metabolized, compartmentalized, and cleared through an equivalent host-specific process?
+E — Endocrine state
+Does the organism occupy an equivalent temporal, regulatory, tissue-level, functional, and historical state?
+The checksum is exact:
+A yes to structure
+does not answer
+architecture, metabolism, or endocrine state.
+Same molecule
+⇏ Same biological system
+The challenge
+This monograph grants the strongest defensible version of the bioidentical claim: after appropriate ester cleavage, the active testosterone molecule can possess the same canonical chemical structure as testosterone produced by the human organism.
+The challenge begins there.
+If comprehensive biological equivalence is being claimed, the evidence must extend beyond the molecule. It must establish the relevant equivalence of provenance, population chemistry, host-specific processing, temporal architecture, feedback, compartmental exposure, functional reserve, biological history, and organismal state—or demonstrate that those dimensions are irrelevant to the exact equivalence being asserted.
+They cannot simply be omitted because the chemical structure is the same.
+We can reproduce the hormone.
+We can reproduce its measured concentration.
+Neither fact establishes that we have reproduced the complete biological conditions that generated endogenous production, the complete spectrum of functions and benefits associated with that production, or the complete spectrum of biological consequences created when the hormone is supplied through sustained external forcing.
+The monograph does not assign those consequences a direction in advance. Their direction, magnitude, distribution, duration, and organismal meaning require evidence beyond structural bioidentity.
+Chemical identity establishes the identity of the ligand at the chemical level. It cannot stand in for evidence about the organism that produced it, the system that receives it, or the biological state created when the hormone arrives from outside.
+The challenge is therefore exact:
+Determine whether the dimensions omitted by molecular identity truly leave the asserted biological equivalence intact—or whether bioidentical identifies the ligand while leaving the identity, history, and state of the biological system unestablished.
+The pages that follow put that distinction to the evidence.  10.5281/zenodo.24497621 Richard Villela 2026-11-24" style="max-width:280px"><a href="pdfs/24497621.pdf"><img src=covers/24497621.jpg alt="THE &quot;NORMAL&quot; TESTOSTERONE PARADOX - Biological Footprint, Six-Gate State Aliasing, Differential Endocrine Memory, and the Forced-State Epigenome Under Exogenous Testosterone" style="width:100%;height:auto;display:block"></a><h3>The “Normal” Testosterone Paradox</h3><p>Richard Villela | 2026</p><p><a href="pdfs/24497621.pdf">Read PDF</a> | <a href="https://doi.org/10.5281/zenodo.24497621">DOI</a></p><p><a href="publications/24497621.html">Read details</a></p></article></div><p id="library-empty" hidden>No matching publications.</p></div></section>
+<section class="section" id="research"><div class="wrap"><div class="section-head"><p class="label">02 / Strategic Research</p><div><h2>Foundations for inquiry</h2><p class="section-intro">The study of human biology under conditions in which biological failure has consequence.</p></div></div><div class="areas"><article class="area"><span class="index">01 / Performance</span><h3>Human performance</h3><p>The biological mechanisms governing human capability and its sustained expression under demand.</p></article><article class="area"><span class="index">02 / Adaptation</span><h3>Biological adaptation</h3><p>The evolutionary and epigenetic architecture through which the organism responds to changing conditions.</p></article><article class="area"><span class="index">03 / Recovery</span><h3>Recovery</h3><p>The mechanisms governing restoration, regeneration and preservation of functional capacity.</p></article><article class="area"><span class="index">04 / Survival</span><h3>Survival</h3><p>Biological resilience under deprivation, environmental stress and competing physiological demands.</p></article><article class="area"><span class="index">05 / Readiness</span><h3>Operational readiness</h3><p>The integration of physiological systems governing sustained capability under consequential conditions.</p></article></div></div></section>
+<section class="section" id="about"><div class="wrap about"><p class="label">03 / About BRAVO1</p><div><h2>Independent by direction.<br><em style="color:var(--accent)">Scientific by method.</em></h2><p>BRAVO1 Independent Military Think Tank is privately funded and independently directed.</p><p>Its research programme produces mechanistic theoretical syntheses, investigating biological architecture through evolutionary reasoning, causal analysis and traceable evidence. Its primary practical reference is the soldier in the field: the integrated human organism under load, deprivation, stress, injury, fatigue and recovery demand.</p><p>Evolutionary Anabolic Epigenetics (EAE) provides the framework for tracing evidence, evaluating mechanisms and examining competing explanations. Unresolved biological questions are carried forward as experimentally testable propositions.</p><p style="font-family:Georgia,serif;font-size:21px;font-style:italic;color:var(--accent)">The field is the operational reference.<br>Experiment is the adjudicator.</p><p>Richard Villela — Logician<br>Advanced Human Study<br>Epigenetic Adaptation Sector<br>Wyoming, USA<br>ORCID: <a href="https://orcid.org/0009-0003-7542-4190">0009-0003-7542-4190</a></p></div></div></section>
+<section class="section communications" id="communications"><div class="wrap"><div class="section-head"><p class="label">04 / Institutional communications</p><div><h2>Beyond the research.</h2></div></div><video controls autoplay muted loop playsinline preload="metadata" aria-label="BRAVO1 Thanksgiving greeting to Brazil"><source src="media/thanksgiving-2026.mp4" type="video/mp4">Your browser does not support inline video. <a href="media/thanksgiving-2026.mp4">Open video</a>.</video><p class="media-caption">THANKSGIVING / 2026 — BRAVO1 greeting to Brazil. Enable sound using the player controls.</p></div></section>
 </main>
 <footer><div class="wrap footer"><span>BRAVO1 / Scientific Research</span><span>Independent scientific research</span><a href="#top">Back to top ↑</a></div></footer>
 <!-- Add verified records as objects with title, authors, year, doi and zenodoUrl. -->
@@ -59,6 +217,9 @@
   });
   if (fragment.childNodes.length) list.replaceChildren(fragment);
 }());
+</script>
+<script>
+(function(){const q=document.getElementById('library-search'), list=document.getElementById('publication-list'), count=document.getElementById('library-count'), empty=document.getElementById('library-empty');function filter(){const terms=q.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);let n=0;for(const a of list.querySelectorAll('article')){const text=((a.dataset.search||'')+' '+a.textContent).toLocaleLowerCase();a.hidden=!terms.every(t=>text.includes(t));if(!a.hidden)n++;}count.textContent=n+' publication'+(n===1?'':'s')+' · Newest first';empty.hidden=n!==0;}q.addEventListener('input',filter);filter();}());
 </script>
 </body>
 </html>
